@@ -26,6 +26,8 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.Image
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
@@ -107,7 +109,7 @@ fun HomeScreen(open: (Route) -> Unit) {
         Column(Modifier.fillMaxSize().systemBarsPadding().verticalScroll(rememberScrollState()).padding(20.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(42.dp).shadow(20.dp, RoundedCornerShape(13.dp), spotColor = C.violet).clip(RoundedCornerShape(13.dp)).background(C.brand), contentAlignment = Alignment.Center) {
-                    Text("A", color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 20.sp)
+                    Image(painterResource(R.drawable.ic_brand_mark), contentDescription = "AppLooma", modifier = Modifier.padding(7.dp).fillMaxSize())
                 }
                 Column(Modifier.padding(start = 12.dp)) {
                     Text("AppLooma RTC", color = C.text, fontSize = 19.sp, fontWeight = FontWeight.ExtraBold)

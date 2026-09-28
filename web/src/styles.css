@@ -38,6 +38,7 @@ svg { display: block; }
 .home { padding: 28px 20px 24px; gap: 22px; overflow-y: auto; }
 .brand { display: flex; align-items: center; gap: 12px; }
 .logo { width: 42px; height: 42px; border-radius: 13px; background: var(--brand); display: grid; place-items: center; font-weight: 800; font-size: 20px; box-shadow: 0 8px 24px rgba(124, 92, 255, 0.45); }
+.logo svg { width: 28px; height: 28px; }
 .brand h1 { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; }
 .brand p { font-size: 12.5px; color: var(--muted); }
 .hero { font-size: 30px; line-height: 1.12; font-weight: 800; letter-spacing: -0.03em; }
