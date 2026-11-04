@@ -9,6 +9,9 @@ import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 
 import com.applooma.samples.java.databinding.ActivityMainBinding;
 import com.applooma.samples.java.databinding.CardBinding;
@@ -38,6 +41,12 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         b = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(b.getRoot());
+        // targetSdk 35+ draws edge to edge: keep the content clear of the status and navigation bars.
+        ViewCompat.setOnApplyWindowInsetsListener(b.getRoot(), (v, insets) -> {
+            Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
+            v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
+            return insets;
+        });
         b.name.setText(App.userName);
         if ("YOUR_APP_ID".equals(BuildConfig.APP_ID)) b.note.setVisibility(View.VISIBLE);
 

@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.applooma.samples.java"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.applooma.samples.java"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
         // Your App ID (console → your app) and a token endpoint on YOUR server.
@@ -30,7 +30,7 @@ android {
 
 dependencies {
     // The UIKit brings the SDK and the Compose screens with it; this app stays pure Java + XML.
-    implementation("com.applooma:uikit-android:0.2.23")
+    implementation("com.applooma:uikit-android:0.3.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("com.google.android.material:material:1.12.0")
 }

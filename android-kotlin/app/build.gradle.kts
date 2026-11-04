@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.applooma.samples"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.applooma.samples"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
         // Your App ID (console → your app) and the token server from ../token-server.
@@ -31,7 +31,7 @@ android {
 
 dependencies {
     // The UIKit brings the SDK with it.
-    implementation("com.applooma:uikit-android:0.2.23")
+    implementation("com.applooma:uikit-android:0.3.0")
     implementation(platform("androidx.compose:compose-bom:2024.09.03"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.foundation:foundation")
