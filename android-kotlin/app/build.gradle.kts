@@ -32,6 +32,7 @@ android {
 dependencies {
     // The UIKit brings the SDK with it.
     implementation("com.applooma:uikit-android:0.5.1")
+    implementation("com.applooma:rtc-android:1.0.2")
     implementation(platform("androidx.compose:compose-bom:2024.09.03"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.foundation:foundation")

@@ -31,6 +31,7 @@ android {
 dependencies {
     // The UIKit brings the SDK and the Compose screens with it; this app stays pure Java + XML.
     implementation("com.applooma:uikit-android:0.5.1")
+    implementation("com.applooma:rtc-android:1.0.2")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("com.google.android.material:material:1.12.0")
 }
